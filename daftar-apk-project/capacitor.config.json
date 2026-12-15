@@ -1,0 +1,6 @@
+{
+  "appId": "com.daftar.almahal",
+  "appName": "دفتر المحل",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
